@@ -1,5 +1,7 @@
 # Working on Cadenzra
 
+Stage: alpha
+
 The design docs under `docs/` are authoritative and were written before the
 code. Read the relevant one before changing behaviour they describe; where
 implementation has since corrected a doc, the doc says so inline and points at
